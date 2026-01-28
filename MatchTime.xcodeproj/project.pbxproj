@@ -8,6 +8,8 @@
 
 /* Begin PBXBuildFile section */
 		828B096F2F29E2E90064B97C /* MatchTime Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 828B096E2F29E2E90064B97C /* MatchTime Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		SHARED0001000000000001 /* Shared in Frameworks */ = {isa = PBXBuildFile; productRef = SHARED0002000000000001 /* Shared */; };
+		SHARED0001000000000002 /* Shared in Frameworks */ = {isa = PBXBuildFile; productRef = SHARED0002000000000002 /* Shared */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -69,6 +71,7 @@
 		828B096E2F29E2E90064B97C /* MatchTime Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "MatchTime Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		828B097D2F29E2EA0064B97C /* MatchTime Watch AppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "MatchTime Watch AppTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		828B09872F29E2EA0064B97C /* MatchTime Watch AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "MatchTime Watch AppUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		SHARED0003000000000001 /* Shared */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = Shared; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -109,6 +112,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				SHARED0001000000000001 /* Shared in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -130,6 +134,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				SHARED0001000000000002 /* Shared in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -159,6 +164,7 @@
 				828B09722F29E2E90064B97C /* MatchTime Watch App */,
 				828B09802F29E2EA0064B97C /* MatchTime Watch AppTests */,
 				828B098A2F29E2EA0064B97C /* MatchTime Watch AppUITests */,
+				SHARED0003000000000001 /* Shared */,
 				828B094C2F29E2E80064B97C /* Products */,
 			);
 			sourceTree = "<group>";
@@ -198,6 +204,7 @@
 			);
 			name = MatchTime;
 			packageProductDependencies = (
+				SHARED0002000000000001 /* Shared */,
 			);
 			productName = MatchTime;
 			productReference = 828B094B2F29E2E80064B97C /* MatchTime.app */;
@@ -266,6 +273,7 @@
 			);
 			name = "MatchTime Watch App";
 			packageProductDependencies = (
+				SHARED0002000000000002 /* Shared */,
 			);
 			productName = "MatchTime Watch App";
 			productReference = 828B096E2F29E2E90064B97C /* MatchTime Watch App.app */;
@@ -688,6 +696,7 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = MatchTime;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.sports";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -723,6 +732,7 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = MatchTime;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.sports";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -999,6 +1009,17 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		SHARED0002000000000001 /* Shared */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Shared;
+		};
+		SHARED0002000000000002 /* Shared */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Shared;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 828B09432F29E2E80064B97C /* Project object */;
 }

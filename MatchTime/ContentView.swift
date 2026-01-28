@@ -6,19 +6,40 @@
 //
 
 import SwiftUI
+import SwiftData
 
 struct ContentView: View {
+    @Environment(MatchViewModel.self) private var viewModel
+    @Environment(\.modelContext) private var modelContext
+
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        TabView {
+            NavigationStack {
+                if viewModel.showingSetup {
+                    SetupView()
+                } else {
+                    ActiveMatchView()
+                }
+            }
+            .tabItem {
+                Label("Match", systemImage: "sportscourt")
+            }
+
+            NavigationStack {
+                MatchHistoryView()
+            }
+            .tabItem {
+                Label("History", systemImage: "clock")
+            }
         }
-        .padding()
+        .onAppear {
+            viewModel.setModelContext(modelContext)
+        }
     }
 }
 
 #Preview {
     ContentView()
+        .environment(MatchViewModel())
+        .modelContainer(for: PersistedMatch.self, inMemory: true)
 }
